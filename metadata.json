@@ -1,0 +1,7 @@
+{
+  "name": "生活日记 - Life Diary",
+  "description": "一个高端、社论风格的健康与间歇性断食追踪应用，旨在提升您的身心健康。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
